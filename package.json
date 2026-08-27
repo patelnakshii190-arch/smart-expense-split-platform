@@ -1,0 +1,13 @@
+{
+  "name": "smart-expense-split-platform",
+  "version": "1.0.0",
+  "description": "Smart Expense Split & Group Payment Platform",
+  "private": true,
+  "scripts": {
+    "dev": "npm run start",
+    "start": "start.bat",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build"
+  }
+}
